@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">InchesToCentimeters</string>
+    <string name="button_convert">Convert</string>
+    <string name="text_view_result">Result</string>
+    <string name="text_view_text_message">Please enter value</string>
+    <string name="text_view_text_options">Convert to:</string>
+    <string name="radio_button_mm">mm</string>
+    <string name="radio_button_cm">cm</string>
+    <string name="radio_button_m">m</string>
+</resources>
